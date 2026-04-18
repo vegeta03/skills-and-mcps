@@ -1,0 +1,64 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+venv/
+ENV/
+env/
+
+# uv / tooling caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# --- Node / Bun (e.g. MCP servers under mcps/) ---
+node_modules/
+
+# --- Environment & secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Test / browser artifacts ---
+artifacts/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Editors (optional noise) ---
+.idea/
+*.swp
+*.swo
+
+# --- Logs ---
+*.log
